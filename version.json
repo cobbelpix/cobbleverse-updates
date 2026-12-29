@@ -1,10 +1,10 @@
 
 {
   "name": "Cobbleverse",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minecraft": "1.21.1",
   "fabric": "0.19.5",
   "changelog": [
-    "Première version du modpack personnalisé."
+    "Test du système de mises à jour automatiques."
   ]
 }
