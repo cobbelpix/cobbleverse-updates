@@ -1,0 +1,4 @@
+
+Cobbleverse Launcher
+Version 1.0.1
+Test de téléchargement automatique réussi.
