@@ -1,0 +1,22 @@
+
+{
+  "schemaVersion": 1,
+  "name": "Cobbleverse",
+  "fromVersion": "1.0.1",
+  "toVersion": "1.0.2",
+  "minecraft": "1.21.1",
+  "fabric": "0.19.5",
+  "generatedAt": "2026-12-30T00:00:00.000Z",
+  "downloadSize": 25,
+  "unchanged": 2481,
+  "added": [
+    {
+      "path": "config/cobbleverse-update-102.txt",
+      "size": 25,
+      "sha256": "8075e8e650c5b68304fd88692c42689a726dee6f8d9c88f00cdecdfbc6be190b",
+      "url": "https://raw.githubusercontent.com/cobbelpix/cobbleverse-updates/41e9c313b326c0fd480611279a95adc7c6df1353/cobbleverse-update-102.txt"
+    }
+  ],
+  "modified": [],
+  "removed": []
+}
