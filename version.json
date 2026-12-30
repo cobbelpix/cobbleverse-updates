@@ -1,10 +1,12 @@
 
 {
   "name": "Cobbleverse",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "minecraft": "1.21.1",
   "fabric": "0.19.5",
   "changelog": [
-    "Test du système de mises à jour automatiques."
+    "Test final des mises à jour automatiques.",
+    "Amélioration du système de téléchargement.",
+    "Aucune modification des mods existants."
   ]
 }
