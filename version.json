@@ -1,12 +1,9 @@
-
 {
   "name": "Cobbleverse",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "minecraft": "1.21.1",
   "fabric": "0.19.5",
   "changelog": [
-    "Test final des mises à jour automatiques.",
-    "Amélioration du système de téléchargement.",
-    "Aucune modification des mods existants."
+    "Ajout de Cobblemon Starlight Fusion 2.0.0."
   ]
 }
