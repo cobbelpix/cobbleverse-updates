@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "name": "Cobbleverse",
+  "fromVersion": "1.0.2",
+  "toVersion": "1.0.3",
+  "minecraft": "1.21.1",
+  "fabric": "0.19.5",
+  "downloadSize": 9270775,
+  "added": [
+    {
+      "path": "mods/starlightfusion-fabric-2.0.0.jar",
+      "size": 9270775,
+      "sha256": "fda82d92504ffe9b3f58ae7c0b3ed8451c64b408cbb07ff7f03f3fe550b34c2a",
+      "url": "https://cdn.modrinth.com/data/nc4mnBEo/versions/VUXY0ywe/starlightfusion-fabric-2.0.0.jar"
+    }
+  ],
+  "modified": [],
+  "removed": []
+}
